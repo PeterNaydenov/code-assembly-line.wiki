@@ -1,7 +1,10 @@
 Here is the general information about Code-Assembly-Line methods:
 
+
 ```js
+
 // * Code-Assembly-Line API
+
 CodeAssemblyLine.prototype = {
    
     // Template I/O Operations
