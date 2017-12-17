@@ -67,7 +67,7 @@ Define separate process for merging results:
 Try this code by yourself. Sandbox with library loaded is available for you on this [fiddle](https://jsfiddle.net/dreamgfx/0gxzf0kn/).
 
 
-# Blocks
+## Blocks
 Blocks is standard place where process result can be saved. Just add process-step 'block' with name and your render is saved for later use. 
 ```js
 const CodeAssemblyLine = require ("code-assembly-line");
@@ -96,7 +96,7 @@ Saved blocks are available to other templates. Use '**greetings**' block from an
 
 
 ## Data
-Data provides content for placeholders if the information is not provided on running the process.
+Data provides alternative content for placeholders if information is missing on running the process.
 Data for **Code-Assembly-Line** is a javascript object where **key is a data-name** and **value is the data itself**. Similar to templates. Example:
 ```js
  data = {
@@ -108,4 +108,4 @@ Data for **Code-Assembly-Line** is a javascript object where **key is a data-nam
 ```
 Try this [code-sample](https://runkit.com/dreamgfx/code-assembly-line.using-data)
 
-Note: Blocks are subset of data.
+**Note**: Blocks are subset of data and can be used on exactly same way.
