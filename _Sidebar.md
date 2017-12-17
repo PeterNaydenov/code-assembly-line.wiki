@@ -4,9 +4,13 @@
   * [[ API  | Methods ]] 
 
 ## Methods
- * [[ .insertTemplate | .insertTemplate ]]
+ * [[ .insertTemplate    | .insertTemplate ]]
  * [[ .insertTemplateLib | .insertTemplateLib ]]
- * [[ .getTemplate | .getTemplate ]]
+ * [[ .getTemplate       | .getTemplate ]]
+ * [[ .getTemplateLib    | .getTemplateLib ]]
+ * [[ .getPlaceholders   | .getPlaceholders ]]
+ * [[ .renameTemplate    | .renameTemplate ]]
+ * [[ .removeTemplate    | .removeTemplate ]]
 
 ## Steps
 
