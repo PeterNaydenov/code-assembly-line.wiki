@@ -3,7 +3,6 @@ Here is the general information about Code-Assembly-Line methods:
 ```js
 // * Code-Assembly-Line API
 CodeAssemblyLine.prototype = {
-      tools  // Usefull template and process related functions (external)
    
     // Template I/O Operations
     , insertTemplate     // Insert templates;
@@ -37,7 +36,7 @@ CodeAssemblyLine.prototype = {
     // Data Manipulation
     , renameData       // Change name of data record
     , removeData       // Remove data record from template engine
-}   // CodeAssemblyLine prototype
+}
 
 ```
 
