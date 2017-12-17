@@ -16,7 +16,7 @@ Code-Assembly-Line is ready to use.
 
 
 ## Templates
-Templates to **Code-Assembly-Line** are simple javascript object where key is a template name and value is a template. Example:
+Templates for **Code-Assembly-Line** are simple javascript object where **key is a template-name** and **value is a template**. Example:
 ```js
  // create a template library
  const templateLibrary = {
@@ -31,7 +31,7 @@ Templates are ready to use.
 
 
 ## Processes
-Process is a list of predefined data-manipulation and rendering steps. It's represented by array of step objects. Every **process-step** has parameter **do** and couple of other params that will help you better to describe the process. Let's look at very simple example with two steps inside it:
+Process is a list of predefined data-manipulation and rendering steps. It's represented by array of step-objects. Every **process-step** has parameter **do** and couple of other params that will help you better to describe the process. Let's look at very simple example with two steps:
 ```js
   const hello = [ 
                      { do: 'set' as: 'user' }
@@ -40,7 +40,7 @@ Process is a list of predefined data-manipulation and rendering steps. It's repr
  
   tplEngine.insertProcess ( hello, 'hello' )   // register process to template engine
 ```
-String data will be converted to object with parameter user and then the object will be rendered with template 'hello'.
+String data will be converted to object with parameter 'user' and then the object will be rendered with template 'hello'.
 
 Let's see some examples:
 ```js
