@@ -65,3 +65,45 @@ Define separate process for merging results:
 ```
 
 Try this code by yourself. Sandbox with library loaded is available for you on this [fiddle](https://jsfiddle.net/dreamgfx/0gxzf0kn/).
+
+
+# Blocks
+Blocks is standard place where process result can be saved. Just add process-step 'block' with name and your render is saved for later use. 
+```js
+const CodeAssemblyLine = require ("code-assembly-line");
+const tplEngine = new CodeAssemblyLine ();
+
+ tplEngine
+   .insertTemplate ( { hello : 'Hello {{user}}!' } )
+   .insertProcess  ( [
+                          { do : 'set', as: 'user' }
+                        , { do: 'draw', tpl: 'hello' }
+                        , { do: 'block', name: 'greetings', space: '\n'}
+                    ], 'greetings' )
+    .run ( 'greetings', [ 'Peter', 'Ivan', 'Stefan', 'Ivo' ])
+
+// ...latter in the code 
+const result = tplEngine.getBlock ( 'greetings' )
+/*  =>
+Hello Peter!
+Hello Ivan!
+Hello Stefan!
+Hello Ivo!
+*/
+```
+
+Saved blocks are available to other templates. Use '**greetings**' block from any other template by using placeholder '**block/greetings**'. Try this [code-sample](https://runkit.com/dreamgfx/code-assembly-line.using-blocks)
+
+
+## Data
+Data provides content for placeholders if the information is not provided on running the process.
+Data for **Code-Assembly-Line** is a javascript object where **key is a data-name** and **value is the data itself**. Similar to templates. Example:
+```js
+ data = {
+            'name' : 'no-name'
+          , 'address' : 'Address is not available'
+        }
+```
+Try this [code-sample](https://runkit.com/dreamgfx/code-assembly-line.using-data)
+
+Note: Blocks are subset of data.
