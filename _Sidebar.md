@@ -3,7 +3,7 @@
   * [[ Getting Started  | Getting started]]
   * [[ API  | Methods ]] 
 
-## Methods
+## Template Methods
  * [[ .insertTemplate    | .insertTemplate ]]
  * [[ .insertTemplateLib | .insertTemplateLib ]]
  * [[ .getTemplate       | .getTemplate ]]
@@ -11,6 +11,14 @@
  * [[ .getPlaceholders   | .getPlaceholders ]]
  * [[ .renameTemplate    | .renameTemplate ]]
  * [[ .removeTemplate    | .removeTemplate ]]
+
+
+
+## Processes Methods
+* [[ .insertProcess    | .insertProcess ]]
+
+
+## Data Methods
 
 ## Steps
 
