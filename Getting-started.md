@@ -103,6 +103,8 @@ Data for **Code-Assembly-Line** is a javascript object where **key is a data-nam
             'name' : 'no-name'
           , 'address' : 'Address is not available'
         }
+
+ tplEngine.insertData ( data )
 ```
 Try this [code-sample](https://runkit.com/dreamgfx/code-assembly-line.using-data)
 
