@@ -49,7 +49,19 @@ Let's see some examples:
    //  => 'Hello Peter'
 
   const friends = [ 'Ivo', 'Georgy', 'Stefan' ];
-  const greetFriends = tplEngine ( 'hello', friends )
+  const greetFriends = tplEngine.run ( 'hello', friends )
   // => [ 'Hello Ivo', 'Hello Georgy', 'Hello Stefan' ]
 ```
 Process will be started for each member of the array. Result will be array of 3 greeting results.
+Define separate process for merging results:
+```js
+ const doMerge =  [ { do:'block', space: ', ' ]   // will combine results in a single string
+ tplEngine.insertProcess ( doMerge, 'merge' ) 
+ const single = tplEngine.run ( ['hello','merge'], friends )   
+/*
+   Will execute process 'hello' and then will execute 'merge'. Result of 'hello' process will be 
+   treated as input-data on running 'merge' process.
+*/
+```
+
+Try this code by yourself. Sandbox with library loaded is available for you on this [fiddle](https://jsfiddle.net/dreamgfx/0gxzf0kn/).
