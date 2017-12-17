@@ -16,7 +16,7 @@
 
 ## Processes Methods
 * [[ .insertProcess    | .insertProcess ]]
-
+* [[ .mixProcess       | .mixProcess ]]
 
 ## Data Methods
 
