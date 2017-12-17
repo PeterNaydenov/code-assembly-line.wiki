@@ -16,7 +16,10 @@
 
 ## Processes Methods
 * [[ .insertProcess    | .insertProcess ]]
-* [[ .mixProcess       | .mixProcess ]]
+* [[ .mixProcess       | .mixProcess    ]]
+* [[ .run              | .run           ]]
+
+
 
 ## Data Methods
 
