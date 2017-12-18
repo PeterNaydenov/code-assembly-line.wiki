@@ -28,7 +28,7 @@
 ## Data Methods
 * [[ .insertData    | .insertData    ]]
 * [[ .insertDataLib | .insertDataLib ]]
-
+* [[ .getBlock      | .getBlock      ]]
 
 
 ## Steps
