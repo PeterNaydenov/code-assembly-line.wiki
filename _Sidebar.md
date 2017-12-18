@@ -19,7 +19,7 @@
 * [[ .mixProcess       | .mixProcess    ]]
 * [[ .run              | .run           ]]
 * [[ .renameProcess    | .renameProcess ]]
-
+* [[ .removeProcess    | .removeProcess ]]
 
 ## Data Methods
 
