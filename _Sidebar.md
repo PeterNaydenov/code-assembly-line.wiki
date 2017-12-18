@@ -26,7 +26,8 @@
 
 
 ## Data Methods
-* [[ .insertData    | .insertData ]]
+* [[ .insertData    | .insertData    ]]
+* [[ .insertDataLib | .insertDataLib ]]
 
 
 
