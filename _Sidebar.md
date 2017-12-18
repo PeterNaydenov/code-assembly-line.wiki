@@ -29,7 +29,7 @@
 * [[ .insertData    | .insertData    ]]
 * [[ .insertDataLib | .insertDataLib ]]
 * [[ .getBlock      | .getBlock      ]]
-
+* [[ .renameData    | .renameData    ]]
 
 ## Steps
 
