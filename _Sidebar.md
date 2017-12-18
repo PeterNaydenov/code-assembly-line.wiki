@@ -3,6 +3,8 @@
   * [[ Getting Started  | Getting started]]
   * [[ API  | Methods ]] 
 
+
+
 ## Template Methods
  * [[ .insertTemplate    | .insertTemplate ]]
  * [[ .insertTemplateLib | .insertTemplateLib ]]
@@ -21,7 +23,12 @@
 * [[ .renameProcess    | .renameProcess ]]
 * [[ .removeProcess    | .removeProcess ]]
 
+
+
 ## Data Methods
+* [[ .insertData    | .insertData ]]
+
+
 
 ## Steps
 
