@@ -18,7 +18,7 @@
 * [[ .insertProcess    | .insertProcess ]]
 * [[ .mixProcess       | .mixProcess    ]]
 * [[ .run              | .run           ]]
-
+* [[ .renameProcess    | .renameProcess ]]
 
 
 ## Data Methods
