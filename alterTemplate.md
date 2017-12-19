@@ -21,3 +21,5 @@ Change placeholder names for template during execution of "run" method. Use it i
 ```
 
 If current-data has items like { user: 'Peter' } and template is '**Hello, {{txt}}**'. The 'alterTemplate' process-step will change template placeholder from 'txt' to 'user'. Template will become: '**Hello, {{user}}**'. The 'alterTemplate' process-step could be much more efficient then 'alter' if data is too big.
+
+**NOTE**: AlterTemplate will **NOT change** template. Altering template placeholders has scope current 'run' process. 
