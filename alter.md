@@ -14,7 +14,7 @@ Will change property names of the current-data to fit the required template plac
 
 ## Types
     
-*  **items**: string | number | Array < string | number >. Represent elements in the list. There are few predefined values: 'first','last','all'. Use number to define element from start to end or (-number) from end to start. Missing selection param is equal to: select: ['all']
+*  **items**: string | number | Array < string | number >. Represent elements in the list. There are few predefined values: 'first','last','all'. Use number to define element from start to end or (-number) from end to start. Missing selection param is equal to: `select: ['all']`
 * **changes**: { before : after }, where before is actual property name that will be renamed to after.
 
 
