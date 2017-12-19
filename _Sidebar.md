@@ -11,6 +11,7 @@
 * [[ set            | set            ]]
 * [[ alter          | alter          ]]
 * [[ alterTemplate  | alterTemplate  ]]
+* [[ add            | add            ]]
 
 
 
