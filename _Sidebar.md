@@ -12,6 +12,7 @@
 * [[ alter          | alter          ]]
 * [[ alterTemplate  | alterTemplate  ]]
 * [[ add            | add            ]]
+* [[ copy           | copy           ]]
 
 
 
