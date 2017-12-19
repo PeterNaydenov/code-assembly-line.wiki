@@ -9,6 +9,7 @@
 * [[ draw   | draw   ]]
 * [[ block  | block  ]]
 * [[ set    | set    ]]
+* [[ alter  | alter  ]]
 
 
 
