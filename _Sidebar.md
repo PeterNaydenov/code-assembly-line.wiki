@@ -5,6 +5,13 @@
 
 
 
+## Steps
+* [[ draw   | draw   ]]
+* [[ block  | block  ]]
+* [[ set    | set    ]]
+
+
+
 ## Template Methods
  * [[ .insertTemplate    | .insertTemplate ]]
  * [[ .insertTemplateLib | .insertTemplateLib ]]
@@ -32,8 +39,5 @@
 * [[ .renameData    | .renameData    ]]
 * [[ .removeData    | .removeData    ]]
 
-## Steps
-* [[ draw   | draw   ]]
-* [[ block  | block  ]]
-* [[ set    | set    ]]
+
 
