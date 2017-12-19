@@ -15,6 +15,7 @@
 * [[ copy           | copy           ]]
 * [[ remove         | remove         ]]
 * [[ template       | template       ]]
+* [[ hook           | hook           ]]
 
 
 
