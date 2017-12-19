@@ -6,10 +6,11 @@
 
 
 ## Steps
-* [[ draw   | draw   ]]
-* [[ block  | block  ]]
-* [[ set    | set    ]]
-* [[ alter  | alter  ]]
+* [[ draw           | draw           ]]
+* [[ block          | block          ]]
+* [[ set            | set            ]]
+* [[ alter          | alter          ]]
+* [[ alterTemplate  | alterTemplate  ]]
 
 
 
