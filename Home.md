@@ -1,7 +1,9 @@
 ##### *WORK IN PROGRESS...*
 
-## Not a standard template engine
-This page will try to describe general concepts and terms used by Code-Assembly-Line. Let's start with five major elements: Templates, processes, process-data, engine-data and blocks.
+## It's not a standard template engine
+Engine works with templates, data and processes. All items are described in JSON compatible format, in a way to exchange resources via standard AJAX calls. Templates are logicless and are fully decoupled from the data. Partial rendering nature of this engine will give you an opportunity to balance rendering between server and client and you will be able to separate localization, design and data rendering processes. Choose a strategy on missing property values and have fine control on data during rendering process by using hook functions. In brief - **Code-Assembly-Line**.
+
+This page describes general concepts and terms used by **Code-Assembly-Line**. If you know how engine was builded, you will know how to use it on the best way. Let's get started.
 
 
 
@@ -25,14 +27,16 @@ Data records are represented by javascript object. Exactly like templates:
                      , 'name' : 'Anonymous' 
                   }
 ```
-Data-record '**alt**' with content 'This image has no description' and data-record '**name**' with content 'Anonymous'. Data can be used for localization purposes or like general available information. Data-records are visible from all render processes. Data can be used also like a library with default values.
+Data-record '**alt**' with content `This image has no description` and data-record '**name**' with content `Anonymous`. Data can be used for localization purposes or like general available information. Data-records are visible from all render processes. Data can be used also like a library with default values.
 
 
 
 ## Process Data
-Process data could be anything. It's data that we provide on starting process.
+Process data has no predefined data structure. It's the data provided on starting process.
 ```js
+  // process can be started with method 'run'
  tplEngine.run ( 'processName', processData )
+
 ```
 Process data could be anything: string, array or object. If data is array every 
 
