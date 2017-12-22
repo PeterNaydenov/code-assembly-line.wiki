@@ -3,7 +3,7 @@
 ## It's not a standard template engine
 Engine works with templates, data and processes. All items are described in JSON compatible format, in a way to exchange resources via standard AJAX calls. Templates are logicless and are fully decoupled from the data. Partial rendering nature of this engine will give you an opportunity to balance rendering between server and client and you will be able to separate localization, design and data rendering processes. Choose a strategy on missing property values and have fine control on data during rendering process by using hook functions. In brief - **Code-Assembly-Line**.
 
-This page describes general concepts and terms used by **Code-Assembly-Line**. If you know how engine was builded, you will know how to use it on the best way. Let's get started.
+This page describes general concepts and terms used in **Code-Assembly-Line**. If you know how engine was build, you will know how to use it on the best way. Let's get started.
 
 
 
