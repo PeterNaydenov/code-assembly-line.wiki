@@ -27,7 +27,7 @@ Data records are represented by javascript object. Exactly like templates:
                      , 'name' : 'Anonymous' 
                   }
 ```
-Data-record '**alt**' with content `This image has no description` and data-record '**name**' with content `Anonymous`. Data can be used for localization purposes or like general available information. Data-records are visible from all render processes. Data can be used also like a library with default values.
+Data-record '**alt**' with content `This image has no description` and data-record '**name**' with content `Anonymous`. Data can be used for localization purposes or like general available information. Data-records **are visible from all render processes**. Data can be used also like a library with default values.
 
 
 
@@ -38,13 +38,15 @@ Process data has no predefined data structure. It's the data provided on startin
  tplEngine.run ( 'processName', processData )
 
 ```
-Process data could be anything: string, array or object. If data is array every 
+Process data could be anything: string, array or object.
+
+
 
 ## Processes
 All the magic happen here. Process is ordered list of process-steps. Steps could do data-object manipulations, drawing data with templates, create new templates, and more. Process name is like macro-instruction that will give you a power to make your project almost as you talk: '**Create header, horizontal navigation. Body should have slider and article. Finish page with standard footer.**'. What process steps can do for you:
 * Manipulation of process-data. Change, remove or add properties to all or selected process-data items;
 * Rename properties to fit with template - alter;
-* Rename template placeholders during process to fit a big data properties - alterTemplate;
+* Rename template placeholders during process to fit a data properties - alterTemplate;
 * Create new properties by render data in a template;
 * Merge rendered process-data items;
 * Convert string process-data items to object;
