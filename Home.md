@@ -115,3 +115,5 @@ const myNavData = [
 tplEngine.run (['nav','saveNav'], myNavData )
 tplEngine.getBlock ( 'nav' )
 ```
+
+Try this code in Runkit: [Code-assembly-line. Full render example](https://runkit.com/dreamgfx/code-assembly-line-full.render-example).
