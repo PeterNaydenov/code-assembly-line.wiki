@@ -7,7 +7,7 @@ This page describes general concepts and terms used in **Code-Assembly-Line**. I
 
 
 
-### Templates
+## Templates
 Small-sized text blocks that contain text and placeholders only. Templates are not tied to the data-model and do not have any logic. Real logicless templates! Templates are a simple Javascript object in which the key is the name of the template, and the value is the template itself. One JS object can contain a lot of templates and could be treated as a template library:
 ```js
  const library = {
@@ -65,9 +65,53 @@ Simple templates, powerful process-steps, engine and process data. Engine is the
 * System placeholder for '_count' process-data items;
 * System placeholder '_attr' for automatic html tags calculation;
 
-How
+Let's bring everything together in single code snippet:
 ```js
+const 
+       CodeAssemblyLine = require ( 'code-assembly-line')
+     , tplEngine = new CodeAssemblyLine()
+     ;
 
-const doNavigation = []
-// TODO: full working example demo
+// --- PREPARE RESOURCES
+const templateLib = {
+                         'a' : '<a href="{{href}}">{{text}}</a>'
+                       , 'li': '<li{{~~_attr}}>{{text}}</li>'
+                       , 'ul': '<ul>{{text}}</ul>'
+                     };
+
+
+// processes
+const doNav = [
+                     { do: 'alterTemplate', tpl: 'a', data: { 'href': 'link'}   }
+                   , { do: 'draw', tpl: 'a', missData: '_hide' }
+                   , { do: 'set', as: 'text' }
+                   , { do: 'add', select:'first', data: { 'className': 'first'}  }
+                   , { do: 'draw', tpl: 'li' }
+                   , { do: 'block',  }
+                   , { do: 'set', as: 'text' }
+                   , { do: 'draw', tpl: 'ul' } 
+              ];
+const saveNav = [{do:'block', name: 'nav' }]
+
+
+
+// --- LOAD RESOURCES
+tplEngine
+      .insertTemplate ( templateLib )
+      .insertProcess ( doNav, 'nav' )      
+      .insertProcess ( saveNav, 'saveNav')
+      
+
+// -- PROCESS-DATA FOR NAVIGATION
+const myNavData = [
+                        { text: 'Home', link: 'home.html' }
+                      , { text: 'Services', link: 'services.html' }
+                      , { text: 'About', link: 'about.html' }
+                      , { text: 'Just text' } // Ignored - no link. Look 2 row of 'doNav' -> missData: '_hide'
+                      , { text: 'Contact', link: 'contact.html' }
+                 ];
+
+// --- RENDER AND RETREAVE
+tplEngine.run (['nav','saveNav'], myNavData )
+tplEngine.getBlock ( 'nav' )
 ```
