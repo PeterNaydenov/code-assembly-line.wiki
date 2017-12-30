@@ -24,7 +24,7 @@
 ## Example:
 ```js
 // Draw data with template 'li'. Hide the rendered block if some placeholder is neglected.   
-{ do: 'draw', template: 'li', missData: '_hide' }
+{ do: 'draw', tpl: 'li', missData: '_hide' }
 
 ```
    
