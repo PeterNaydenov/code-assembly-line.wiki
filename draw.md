@@ -4,7 +4,7 @@
 ```js
   { 
        do: 'draw'
-     , template: templateName
+     , tpl: templateName
      , as: newParam
      , missData?: missFullDataStrategy
      , missField?: missFieldStrategy
