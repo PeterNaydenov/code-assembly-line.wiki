@@ -1,5 +1,23 @@
-Hook can start client function on specific place of process execution. 
+Hook functions in `Code-Assembly-Line` are providing a program-logic for render-processes. Having a logicless templates in Code-Assembly-Line doesn't mean that we don't need logic at all. Hooks are coming as a separate program component that can be different for each render-process execution.
+
+Associate hook functions and process during the process execution run. Every single execution can have different hook function. Hook names are the same in order to describe their role inside the render process:
+```js
+ // * Hook function
+ function hookFunction ( currentData ) {
+     // Manipulate data and return it...
+     return currentData
+  }
+ // * Provide hook functions during execution of the process:
+ tplEngine.run ( 'processName', data, { hookName: hookFunction })
+```
+
+Hook can be described as a separate process-step and will look like this:
+```js
+ { do: 'hook', name: 'hookName' }
+```
 Find available hook names by requesting ` tplEngine.getHooks ( processList ) ` where processList is an array of process names. Function will return object with all hookNames where hook names look like this: 'processName/hookname'.
+
+Hook functions are not used only from `hook` step. They are used also from `draw` step by using **hook** and **watchHook** parameters. Find more details about this in **draw** step description. 
 
 ## Fields
 ```js
@@ -11,7 +29,7 @@ Find available hook names by requesting ` tplEngine.getHooks ( processList ) ` w
 
 ## Types
 
-* **hookName**: string
+* **hookName**: string. Hook function name that should be executed. It's the **key** in **the hook** object.
 
 
 ## Example
