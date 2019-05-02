@@ -14,9 +14,10 @@ Process save also checks for:
 ## Fields
 ```js
  { 
-      do   : 'save'
-    , as   : place
-    , name : itemName 
+      do      : 'save'
+    , as      : place
+    , name    : itemName
+    , method ?: saveMethod
  }
 ```
 
@@ -26,6 +27,11 @@ Process save also checks for:
  
 * **place**: enum { 'template', 'process', 'data', 'block' }
 * **itemName**: string.
+* **saveMethod**: enum. How to save the result. Default value is **add**. Possible values:
+    - **add**(default): Add only non existing values. Do not change fields that already exists;
+    - **update**: Overwrite only existing fields. Do not add new records;
+    - **overwrite** : overwrite existing record (default option);
+    - **heap** : Combine the old and the new value;
 
 
 
@@ -35,4 +41,5 @@ Process save also checks for:
 
 ```
 
-Will create new template 'theme1/login' and will put there the information from current-data.
+Will create new template 'theme1/login' and will put there the information from current-data. 
+If template name already exists will keep existing record.
