@@ -17,9 +17,9 @@
 * **blockname**: string. Used when we want to save block for use from other process
 * **spaceSymbol**: string. Represent space between rendered elements. ', ' will separate elements with coma, '\n' will separate with new line, etc. Default spaceSymbol is empty space.
 * **saveMethod**: enum. How to save the result. Possible values:
-    - **add**(default): Add only non existing values. Do not change fields that already exists;
+    - **add**(default): Add only a non-existing values. Do not change fields that already exist;
     - **update**: Overwrite only existing fields. Do not add new records;
-    - **overwrite** : overwrite existing record (default option);
+    - **overwrite** : Overwrite existing record;
     - **heap** : Combine the old and the new value;
 
 ## Example
