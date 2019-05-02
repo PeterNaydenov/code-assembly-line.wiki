@@ -25,9 +25,9 @@ Process save also checks for:
 
 ## Types
  
-* **place**: enum { 'template', 'process', 'data', 'block' }. Place to write the result.
+* **place**: 'template' | 'process' | 'data' | 'block'. How to save the result.
 * **itemName**: string. Save result with this name.
-* **saveMethod**: enum {'add','update','overwrite','heap'}. How to save the result. Default value is **add**. Possible values:
+* **saveMethod**: 'add' | 'update' | 'overwrite' | 'heap'. How to save the result. Default value is **add**. Possible values:
     - **add**(default): Add only a non-existing values. Do not change fields that already exist;
     - **update**: Overwrite only existing fields. Do not add new records;
     - **overwrite** : Overwrite existing record;
