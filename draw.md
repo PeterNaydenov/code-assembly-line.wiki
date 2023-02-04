@@ -20,7 +20,7 @@
 * **missFullDataStrategy**: '_hide' | '_fn' | string. Behaviour of render-engine if not full dataset available. Could hide the block or substitute with custom error. '_fn' will search for hook function. Missing 'missData' will render block with template placeholders.
 * **missFieldStrategy**: '_hide' | '_position' | '_fn' | string. Behaviour of render-engine on missing data-field. Placeholder could be hidden, substituted with placeholder name or customized with error message. '_fn' will execute hook function. Missing 'missField' property will render blocks with template placeholders.
 * **hookFunction** : string. Hook function that will be executed if missFieldStrategy or missFullDataStrategy are set to '_fn'.
-* **watchHookFunction** : string. Hook function that will be executed on each change of data-segment during `draw` step execution.
+* **watchHookFunction** : string. Hook function that will be executed on each data-segment during `draw` step execution.
 * **spaceSymbol** : string. Works only when watchHook is defined. Represent space between rendered elements. ', ' will separate elements with coma, '\n' will separate with new line, etc. Default spaceSymbol is empty space.
 
 
