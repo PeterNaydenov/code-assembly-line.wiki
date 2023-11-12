@@ -1,22 +1,22 @@
 ## Installation
 Add code-assembly-line to your project:
 ```
- npm install code-assembly-line --save-dev
+ npm install code-assembly-line
 ```
 
 Create new instance of the engine:
 ```js
- const CodeAssemblyLine = require ( 'code-assembly-line' );
-
+ import CodeAssemblyLine from 'code-assembly-line'
  // start instance of template engine
- const tplEngine = new CodeAssemblyLine ()
+ const tplEngine = new CodeAssemblyLine ();
 ```
+
 Code-Assembly-Line is ready to use.
 
 
 
 ## Templates
-Templates for **Code-Assembly-Line** are simple javascript object where **key is a template-name** and **value is a template**. Example:
+Templates for **Code-Assembly-Line** are simple javascript object where **key is a template-name** and **value is the template**. Example:
 ```js
  // create a template library
  const templateLibrary = {
@@ -24,7 +24,7 @@ Templates for **Code-Assembly-Line** are simple javascript object where **key is
 ,  'bye'   : 'Bye {{user}}'
 }
 
- tplEngine.insertTemplate ( templateLibrary )   // provide more then one template at once.
+ tplEngine.insertTemplate ( templateLibrary )   // provide more than one template at once.
 ```
 Templates are ready to use.
 
